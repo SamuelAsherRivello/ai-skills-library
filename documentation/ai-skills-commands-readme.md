@@ -1,3 +1,9 @@
+# Video
+
+[![AI Series: Pushing & Pulling Skills](marketing/images/pushing-pulling-skills-video.png)](https://www.youtube.com/watch?v=99bDLb7WcM8)
+
+---
+
 # AI Skills Library Commands
 
 Use these commands to copy or move skills between this library checkout, global Codex skills, and a project's `.agents/skills` directory. Each location is an independent copy unless a move command removes its verified source.

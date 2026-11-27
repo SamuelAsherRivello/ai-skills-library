@@ -1,3 +1,9 @@
+# Video
+
+[![AI Series: Game Project Template](marketing/images/game-project-template-video.png)](https://www.youtube.com/watch?v=SmVa-FBMTbs)
+
+---
+
 # AI Skills Create Game
 
 Use `$ai-skills-create-game` to turn a game idea into a tested browser game with a public GitHub Pages demo. Single player is the default; multiplayer requests use the shared Colyseus server and a verified Vercel backend.
