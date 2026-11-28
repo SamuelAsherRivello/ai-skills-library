@@ -1,3 +1,9 @@
+# Video
+
+[![AI Series: Game Project Template](marketing/images/game-project-template-video.png)](https://www.youtube.com/watch?v=SmVa-FBMTbs)
+
+---
+
 # Workflows
 
 Reusable AI workflows turn good instructions into consistent, repeatable results.
